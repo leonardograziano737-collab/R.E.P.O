@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+
+body{
+    margin: 20px;
+    background-color: rgb(73, 73, 73);
+   
+}
+
+#miimagen1{
+    width: 300px;
+}
